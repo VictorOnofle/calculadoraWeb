@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <!-- Ítalo Libertucci dos Santos- RA 3101392511001 -->
+    <!--Victor Hugo Gonsalves Onofle- RA 3101392511001 -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Científica</title>
+    <link rel="stylesheet" href="style (1).css">
+</head>
+<body>
+    <div id="calculadora">
+        <input id="display" readonly>
+
+        <div id="teclas">
+            <!-- Linha 1 - Funções de limpeza e parênteses -->
+            <button onclick="limpaTela()" class="limpar-btn">C</button>
+            <button onclick="backspace()" class="funcao-btn">⌫</button>
+            <button onclick="operar('(')" class="funcao-btn">(</button>
+            <button onclick="operar(')')" class="funcao-btn">)</button>
+
+            <!-- Linha 2 - Funções trigonométricas -->
+            <button onclick="funcao('sin')" class="operador-btn">sin</button>
+            <button onclick="funcao('cos')" class="operador-btn">cos</button>
+            <button onclick="funcao('tan')" class="operador-btn">tan</button>
+            <button onclick="funcao('sqrt')" class="operador-btn">√</button>
+
+            <!-- Linha 3 - Funções de potência -->
+            <button onclick="funcao('pow2')" class="operador-btn">x²</button>
+            <button onclick="funcao('pow3')" class="operador-btn">x³</button>
+            <button onclick="operar('**')" class="operador-btn">xʸ</button>
+            <button onclick="funcao('pi')" class="operador-btn">π</button>
+
+            <!-- Linha 4 - Números 7-9 e divisão -->
+            <button onclick="operar('7')" class="numero-btn">7</button>
+            <button onclick="operar('8')" class="numero-btn">8</button>
+            <button onclick="operar('9')" class="numero-btn">9</button>
+            <button onclick="operar('/')" class="operador-btn">÷</button>
+
+            <!-- Linha 5 - Números 4-6 e multiplicação -->
+            <button onclick="operar('4')" class="numero-btn">4</button>
+            <button onclick="operar('5')" class="numero-btn">5</button>
+            <button onclick="operar('6')" class="numero-btn">6</button>
+            <button onclick="operar('*')" class="operador-btn">×</button>
+
+            <!-- Linha 6 - Números 1-3 e subtração -->
+            <button onclick="operar('1')" class="numero-btn">1</button>
+            <button onclick="operar('2')" class="numero-btn">2</button>
+            <button onclick="operar('3')" class="numero-btn">3</button>
+            <button onclick="operar('-')" class="operador-btn">−</button>
+
+            <!-- Linha 7 - Zero, ponto, igual e adição -->
+            <button onclick="operar('0')" class="numero-btn">0</button>
+            <button onclick="operar('.')" class="numero-btn">.</button>
+            <button onclick="calcular()" class="igual-btn">=</button>
+            <button onclick="operar('+')" class="operador-btn">+</button>
+        </div>
+    </div>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
